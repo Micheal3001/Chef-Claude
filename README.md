@@ -2,6 +2,20 @@
 
 Chef Claude is an AI-powered recipe generator built with React and Vite. The application allows users to enter ingredients they have available and generates personalized recipe suggestions using artificial intelligence through the Hugging Face API.
 
+## 📸 Application Screenshots
+
+<p align="center">
+  <img src="src/images/Screenshots/screen1.png" width="48%" alt="Chef Claude Screenshot 1" />
+  <img src="src/images/Screenshots/Screen2.png" width="48%" alt="Chef Claude Screenshot 2" />
+</p>
+
+<p align="center">
+  <img src="src/images/Screenshots/screen3.png" width="48%" alt="Chef Claude Screenshot 3" />
+  <img src="src/images/Screenshots/screen4.png" width="48%" alt="Chef Claude Screenshot 4" />
+</p>
+
+---
+
 ## 🚀 Features
 
 - Add ingredients through an interactive user interface.
